@@ -1,0 +1,8 @@
+schema: spec-driven
+
+context: |
+  Project name: DataAnnotation
+  Domain: multimodal data annotation
+  Core task families: multi-image QA, education QA, search-grounded QA, full-video QA, profile-memory QA, interleaved text-image QA, audio-video QA, single-image bbox QA, and keyframe QA
+  Platform shape: local single-user web application first, team workflow later
+  Stack direction: React frontend, Python FastAPI backend, local filesystem storage, SQLite first
